@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Clove 
 
-<!--
-**clove-snpts/clove-snpts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring software engineer 
+Passionate about building clean, user-friendly web and mobile applications 
 
-Here are some ideas to get you started:
+## Tech Stack
+- JavaScript / TypeScript 🟨
+- React Native (multi-platform: Android & iOS) 
+- Web Development (HTML, CSS, JavaScript) 
+- Python 🐍
+- C++ 
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Core JavaScript logic & fundamentals 🧩
+- Advanced React Native patterns ⚛️
+- Python for problem-solving & projects 🐍
+- Flutter (coming soon)
+
+## Goals
+- Write clean, maintainable code 
+- Build scalable multi-platform apps 
+- Strengthen problem-solving and software fundamentals 
+
+## Project
+- Skitch - All around student helper app (React Native) 
